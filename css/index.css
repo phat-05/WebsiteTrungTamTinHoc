@@ -1,0 +1,375 @@
+header {
+    margin-top: 1rem;
+
+}
+
+.ads {
+    position: relative; 
+    width: 60%;
+    box-sizing: border-box;
+}
+
+.ads img{
+    width: 100%;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.ads > div {
+    position: absolute;
+    bottom: 5px;
+    z-index: 2;
+    right: 50%;
+}
+
+.ads button {
+    width: 5px;
+    height: 15px;
+    border-radius: 10px;
+    opacity: 0.4;
+}
+
+.anos {
+    width: 40%; 
+    padding-left: 1rem; 
+    height: 456px; 
+    box-sizing: border-box;
+}
+
+.anos .menu {
+    overflow-y: scroll;
+    height: 100%;
+    padding: 0;
+}
+
+.anos h2 {
+    background-color: #1344de;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 0;
+    margin: 0;
+}
+
+.anos a {
+    width: 100%;
+    background-color: rgba(128, 128, 128, 0.192);
+    color: black;
+    text-decoration: none;
+    text-align: start;
+    border-bottom: 1px solid black;
+}
+
+.anos a img {
+    width: 120px;
+}
+
+.anos a * {
+    margin: 10PX;
+}
+
+.anos a:hover {
+    background-color: lightskyblue;
+}
+
+.courses {
+    margin-top: 1rem ;
+    text-wrap: wrap;
+    padding-bottom: 2rem;
+}
+
+.courses .menu {
+    background-color: rgba(160, 160, 160, 0.295);
+    flex-wrap: wrap;
+}
+
+main .title1 {
+    background-color: white;
+    text-align: center;
+    font-size: 2rem;
+    padding: 1rem;
+}
+
+.courses .menu > li {
+    width: 25%;
+    padding: 25px;
+    box-sizing: border-box;  
+}
+
+.course {
+    width: 100%;
+    display: block;
+    text-decoration: none;
+    color: black;
+}
+
+.course > div {
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: white;
+    position: relative;
+}
+
+.course img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.course h2 {
+    text-align: center;
+}
+
+.course p {
+    padding: 0 15px;
+}
+
+.course .date {
+    font-style: italic;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.courses .more {
+    margin-top: 10px;
+    display: block;
+    color: white;
+    background-color: #1344de;
+    width: 20%;
+    height: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 25px;
+}
+
+.courses .more:hover {
+    box-shadow: 1px 2px 3px gray;
+    transform:translateY(-1px);
+}
+
+.border {
+    width: 104%;
+    height: 104%;
+    background: conic-gradient(blue, darkblue, red, darkred);
+    position: absolute;
+    top: -2%;
+    left: -2%;
+    z-index: -99;
+    border-radius: 15px;
+    animation: spin 1s infinite;
+    display: none;
+}
+
+@keyframes spin {
+    from {background: conic-gradient(from 0deg,blue, darkblue, red, darkred);}
+    10% {background: conic-gradient(from 36deg,blue, darkblue, red, darkred);}
+    20% {background: conic-gradient(from 72deg,blue, darkblue, red, darkred);}
+    30% {background: conic-gradient(from 108deg,blue, darkblue, red, darkred);}
+    40% {background: conic-gradient(from 144deg,blue, darkblue, red, darkred);}
+    50% {background: conic-gradient(from 180deg,blue, darkblue, red, darkred);}
+    60% {background: conic-gradient(from 216deg,blue, darkblue, red, darkred);}
+    70% {background: conic-gradient(from 252deg,blue, darkblue, red, darkred);}
+    80% {background: conic-gradient(from 288deg,blue, darkblue, red, darkred);}
+    90% {background: conic-gradient(from 324deg,blue, darkblue, red, darkred);}
+    to {background: conic-gradient(from 360deg,blue, darkblue, red, darkred);}
+}
+
+.course > div:hover {
+    border-color: transparent;
+}
+
+.course > div:hover .border{
+    display: block;
+    z-index: -99;
+}
+
+.teachers > .menu {
+    background-image: url(/images/background1.jpg);
+    height: 500px;
+    margin-top: 10px;
+}
+
+.teachers .menu li {
+    flex: 1;
+}
+
+.teachers img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    border-radius: 70px;
+    border: 5px solid black; 
+    margin: auto;
+    margin-top: 10rem;
+    transition: width 1.5s, transform 1s, height 1.5s, border-radius 1s;
+}
+
+.teachers .name {
+    text-align: center;
+    color: black;
+
+}
+
+.teachers a {
+    text-decoration: none;
+}
+
+.teachers a:hover img {
+    width: 150px;
+    height: 150px;
+    border-radius: 120px;
+    transform: translateY(-50%);
+    border-color: #1344de;
+}
+
+.teachers a:hover .name{
+    color: #1344de;
+    font-weight: 900; 
+}
+
+.feedback > ul.menu{
+    background-color: azure;
+    color: whitesmoke;
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+}
+
+.feedback > ul.menu > li {
+    width: 400px;
+    height: auto;
+    background-color: #1344de;
+    padding: 20px;
+    border-radius: 50% 10px 10px 10px;
+    display: none;
+}
+
+.feedback .menu h4 {
+    text-wrap: nowrap;
+    margin: 5px 0;
+}
+
+.feedback p {
+    padding: 10px;
+    margin-left: 10px;
+    font-weight: 400;
+}
+
+.feedback img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+.rate {
+    color: yellow;
+}
+
+.fa-angle-left {
+    position: absolute;
+    top: 50%;
+    width: 2rem;
+    height: 2rem;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 50%;
+    color: black;
+    line-height: 2rem !important;
+}
+
+.fa-angle-right {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 2rem;
+    height: 2rem;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 50%;
+    color: black;
+    line-height: 2rem !important;
+}
+
+.feedback .menu i:hover{
+    background-color: black;
+    color: white;
+    box-shadow: 1px 2px 2px gray;
+}
+
+.consult > div:first-child {
+    padding: 30px;
+}
+
+.consult > .flex > p {
+    width: 50%;
+    padding: 90px 10px;
+    margin: 1rem;
+    font-weight: bold;
+}
+
+.consult ul > li > * {
+    height: 50px;
+    line-height: 50px;
+    margin: 0;
+    padding: 25px 5px;
+    text-shadow: 1px 2px 3px #1344de;
+}
+
+.consult ul > li:nth-child(2){
+    margin-left: 50px;
+}
+
+.consult h1 {
+    font-size: 2rem;
+    color: orangereD !important;
+}
+
+.consult div:last-child h1 {
+    color: #ffd500 !important;
+    text-align: center;
+    margin: 3rem 0;
+}
+
+.signup {
+    background-color: #38d1d4;
+    padding: 30px;
+}
+
+.signup input {
+    width: 50%;
+    height: 3rem;
+    border-radius: 10px;
+    border: 2px solid #2ba296;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.signup > a.center {
+    width: 30%;
+    background-color: #f8d72e;
+    border-radius: 10px;
+    height: 3rem;
+    text-decoration: none;
+    text-align: center;
+    line-height: 3rem;
+    color: #1344de;
+    font-weight: bold;
+}
+
+.signup > a.center:hover {
+    box-shadow: 0 0 3px #f8d72e;
+    transform: translateY(-3px);
+    background-color: #1344de;
+    color: #f8d72e;
+}
+
+.signup h1 i {
+    font-size: 5rem;
+}
+
+.signup h1:last-child {
+    display: none;
+}

@@ -1,0 +1,141 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.flex {
+    display: flex;   
+    flex-wrap: wrap;                                                                                                                   
+}
+
+.right {
+    margin-left: auto;
+}
+
+.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav img {
+    width: 200px;
+    padding-top: 5px ;
+}
+
+.menu {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    padding: 0;
+    margin: 0;
+}
+
+.menu .right i{
+    margin-right: 10px;
+    color: #ffd500;
+}
+
+.menu .right a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #1344de;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.menu a.login {
+    background-color: #1344de;
+    border-radius: 5px;
+    color: white;
+}
+
+.menu .right a:hover {
+    background-color: #1344de;
+    color: white;
+    border-radius: 5px;
+}
+
+.menu a.login:hover {
+    background-color: white;
+    border: 2px solid #1344de;
+    border-radius: 5px;
+    color: #1344de;
+    box-sizing: border-box;
+    padding: 8px;
+}
+
+
+.line {
+    display: block;
+    width: 25%;
+    height: 5px;
+    background-color: #1344de;
+    border-radius: 3px;
+}
+
+.fixed {
+    left: 0;
+    right: 0;
+    z-index: 99; 
+    background-color: white; 
+    top: 0; 
+    position: fixed;
+    padding: 10px; 
+    border-bottom: 2px solid lightblue; 
+    box-shadow: 2px 2px 2px grey;
+}
+
+footer {
+    background-color: #1344de;
+    padding: 0 1rem;
+    color: white;
+    margin-top: 10px;
+    position: static;
+    background-image: url(../images/footer.jpg);
+    background-size: 100vw 100%;
+}
+
+footer h3{
+    padding: 1rem;
+    border-bottom: 3px solid white;
+}
+
+footer i{
+    margin-right: 5px;
+}
+
+footer ul > li {
+    margin: 10px 0;
+}
+
+footer ul > li a {
+    color: white;
+    text-decoration: none;
+}
+
+footer > div:last-child {
+    border-top: 2px solid white;
+    text-align: center;
+    height: 4rem;
+    line-height: 4rem;
+}
+
+#top {
+    width: 3rem;
+    height: 3rem;
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    color: yellow;
+    border: none;
+    border: 2px solid #2ba296;
+    z-index: 999;
+    text-shadow: 2px 2px 2px black;
+    text-align: center;
+    line-height: 3rem;
+    border-radius: 50%;
+}
