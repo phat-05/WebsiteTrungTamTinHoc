@@ -21,21 +21,24 @@
                     <img src="/images/logo.webp" alt="logo-dai-hoc-mo">
                 </a>
             </li>
-            <div class="right flex">
-                <li class="search flex">
-                    <input id="search" type="text" placeholder="Tìm kiếm khóa học">
-                    <a href="javascript:;"><i class="fa-solid fa-magnifying-glass"></i></a>
-                </li>
+            <li><a id="bar" href="javascript:;"><i class="fa-solid fa-bars"></i></a></li>
+            <li class="search flex">
+                <input id="search" type="text" placeholder="Tìm kiếm khóa học">
+                <a  id="squit" href="javascript:;"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </li>
+            <li>
                 <div class="results menu">
-                    <a href="javascript:;" id="squit">&times;</a>
                     <ul class="menu">
                     </ul>
                 </div>
+            </li>
+            <div class="right flex">
                 <li><a href="index.html"><i class="fa-solid fa-house"></i>Trang Chủ</a></li>
                 <li><a href="khoa-hoc.html"><i class="fa-solid fa-book-bookmark"></i>Khóa Học</a></li>
                 <li><a href="lien-he.html"><i class="fa-solid fa-phone"></i>Liên Hệ</a></li>
                 <li><a href="dang-ky.html">Đăng Kí</a></li>
                 <li><a class="login" href="dang-nhap.html">Đăng Nhập</a></li>
+                <li><a id="quitM" href="javascript:;">&times;</a></li>
             </div>
         </ul>
     </nav>
@@ -1804,7 +1807,6 @@
             Copyright&copy - Trung tâm tin học Trường Đại học Mở Thành phố Hồ Chí Minh 
         </div>
     </footer>
-    <button id="top"><i class="fa-solid fa-angle-up"></i></button>
-    <div id="progress"></div>   
+    <a href="javascript:;" id="top"><i class="fa-solid fa-angle-up"></i></a>  
 </body>
 </html>

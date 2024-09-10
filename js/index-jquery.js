@@ -24,4 +24,13 @@ $(document).ready(function() {
             scrollTop: 0
         }, 1000)
     })
+
+    $("#bar").click(function() {
+        $("nav .right").css("display", "block")
+        $("#quitM").css("display", "block")
+        $("#quitM").click(function() {
+            $(this).css("display", "none")
+            $("nav .right").css("display", "none")
+        })
+    })
 })

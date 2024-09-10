@@ -89,6 +89,84 @@ header img {
     background-color: black;
 }
 
-/* .smedia a:hover {
+#bar {
+    display: none;
+}
 
-} */
+#quitM {
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 100%;
+    background-color: red;
+    color: white;
+    height: 1rem;
+    line-height: 1rem;
+}
+
+@media  screen and (width < 1000px) {
+    body > * {
+        overflow-x: hidden;
+    }
+
+    header {
+        display: none;
+    }
+
+    #bar {
+        display: block;
+        position: absolute;
+        right: 0;
+        padding: 10px;
+    }
+
+    .flex {
+        display: block;
+    }
+
+    nav .menu {
+        display: flex;
+    }
+
+    .anos {
+        width: 100%;
+        padding: 0;
+        margin: 1rem 0;
+    }
+
+    nav .right {
+        position: fixed;
+        background-color: #2ba296   ;
+        z-index: 999;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 30%;
+        display: none;
+    }
+
+    nav .right a {
+        color: white !important;
+        border-radius: 10px 0 0 10px !important;
+    }
+
+    .intro {
+        height: fit-content;
+        padding: 20px;
+    }
+
+    .smedia {
+        width: 40%;
+        top: 10%;
+    }
+
+    .contact ul {
+        width: 100%;
+    }
+}
+
+@media  screen and (width >= 1000px) {
+    #nav > li:first-child {
+        display: none;
+    }
+}

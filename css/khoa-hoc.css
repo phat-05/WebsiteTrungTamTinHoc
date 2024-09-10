@@ -3,60 +3,35 @@
 }
 
 .search {
-    width: 500px;
+    display: block;
+    margin-left: 100px !important;
     position: relative;
-    z-index: 1000;
+    width: 300px;
+    z-index: 9999;
 }
 
 #search {
-    width: 80%;
-    border-radius: 50px;
-    padding-left: 3.5rem;
-    box-shadow: 0 0 5px grey;
-    border: 1px solid gray;
-    height: 2.5rem;
+    height: 2rem;
+    border-radius: 20px;
+    width: 100%;
+    padding-left: 20px;
 }
 
 #search:focus {
-    outline: 2px solid #1344de;
+    box-shadow: 0 0 10px grey;
 }
 
-.search a {
-    text-align: center;
+.search i {
     position: absolute;
-    left: 0;
-    top: -5px;
-    bottom: 0;
-    text-align: center;
-    border-radius: 50% !important;
-    border: 2px solid transparent;
-    box-sizing: border-box;
-}
-
-.search a:hover {
-    background-color: transparent !important;
-}
-
-.search a  > i{
-    position: relative;
+    right: 0;
     top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translateY(-55%);
+    z-index: 100;
 }
 
-.search a:hover  > i {
-    color: #1344de;
-}
 
-.results #squit {
-    position: absolute;
-    top: 5px;
-    right: 2rem;
-    color: white;
-    background-color: red;
-    width: 15px;
-    border-radius: 10px;
-    text-align: center;
+.fa-xmark {
+    color: red;
 }
 
 .tab ul.menu {
@@ -144,7 +119,7 @@ main > h1 {
 
 #quit {
     top: 0;
-    left: -40%;
+    right: 100%;
     position: absolute;
     display: none;
 }
@@ -161,7 +136,7 @@ main > h1 {
     display: block;
     width: 100%;
     text-decoration: none;
-    background-color: rgba(128, 128, 128, 0.205);
+    background-color: rgba(255, 255, 255, 0.8);
     padding: 20px;
     box-sizing: border-box;
     color: black;
@@ -204,6 +179,109 @@ main > h1 {
 
 .results a {
     width: 99%;
+}
+
+#bar {
+    display: none;
+}
+
+#quitM {
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 100%;
+    background-color: red;
+    color: white;
+    height: 1rem;
+    line-height: 1rem;
+}
+
+@media  screen and (width < 1000px) {
+    body > * {
+        overflow-x: hidden;
+    }
+
+    #bar {
+        display: block;
+        position: absolute;
+        right: 0;
+        padding: 10px;
+    }
+
+    .flex {
+        display: block;
+    }
+
+    nav .menu {
+        display: flex;
+    }
+
+    .search {
+        width: 94%;
+        margin-left: 0 !important;
+    }
+
+    nav .right {
+        position: fixed;
+        background-color: #2ba296   ;
+        z-index: 999;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 30%;
+        display: none;
+        z-index: 99999;
+    }
+
+    nav .right a {
+        color: white !important;
+        border-radius: 10px 0 0 10px !important;
+    }
+
+    .tab li {
+        height: 3rem !important;
+        background-size: 100% auto !important;
+    }
+
+    .tab a {
+        padding: 0 !important;
+        line-height: 3rem !important;
+    }
+
+    .courses .course img{
+        width: 100%;   
+    }
+
+    .courses .course img + div {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    #sort {
+        width: 40%;
+        margin-top: 20px;
+        margin-left: auto;
+        box-sizing: border-box;
+    }
+
+    #quit {
+        right: 40%;
+    }
+
+    .results img {
+        width: 100%;
+    }
+
+    .results ul{
+        display: block;
+        width: 100%;
+    }
+
+    .results ul a > div{
+        display: flex !important;
+        width: 100%;
+    }
+    
 }
 
 

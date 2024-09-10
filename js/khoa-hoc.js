@@ -28,9 +28,13 @@ window.onload = function() {
 
     //search 
     let srch = document.getElementById("search")
+    let squit = document.querySelector("#squit > i")
+    let rlts = document.querySelector(".results > ul")
+    rlts.parentElement.style.display = "none"
     let checkValue = ""
     srch.onfocus = function() {
-        let rlts = document.querySelector(".results > ul")
+        squit.classList.remove("fa-magnifying-glass")
+        squit.classList.add("fa-xmark")
         document.querySelector(".results").style.display = "block"
         let name = document.querySelectorAll(".courses h2")
         setInterval(function() {
@@ -51,6 +55,8 @@ window.onload = function() {
     }
 
     document.getElementById("squit").onclick = function() {
+        squit.classList.remove("fa-xmark")
+        squit.classList.add("fa-magnifying-glass")
         document.querySelector(".results").style.display = "none"
     }
 

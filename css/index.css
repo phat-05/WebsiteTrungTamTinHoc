@@ -1,6 +1,5 @@
 header {
     margin-top: 1rem;
-
 }
 
 .ads {
@@ -11,7 +10,7 @@ header {
 
 .ads img{
     width: 100%;
-    height: 500px;
+    height: 542px;
     border-radius: 10px;
 }
 
@@ -19,7 +18,8 @@ header {
     position: absolute;
     bottom: 5px;
     z-index: 2;
-    right: 50%;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .ads button {
@@ -32,14 +32,12 @@ header {
 .anos {
     width: 40%; 
     padding-left: 1rem; 
-    height: 456px; 
     box-sizing: border-box;
 }
 
 .anos .menu {
     overflow-y: scroll;
-    height: 100%;
-    padding: 0;
+    height: 500px;
 }
 
 .anos h2 {
@@ -47,17 +45,15 @@ header {
     color: white;
     text-align: center;
     padding: 5px;
-    border-radius: 10px 10px 0 0;
-    margin-bottom: 0;
     margin: 0;
+    border-radius: 10px 10px 0 0;
 }
 
 .anos a {
     width: 100%;
-    background-color: rgba(128, 128, 128, 0.192);
+    background-color: rgba(0, 0, 0, 0.2);
     color: black;
     text-decoration: none;
-    text-align: start;
     border-bottom: 1px solid black;
 }
 
@@ -66,17 +62,11 @@ header {
 }
 
 .anos a * {
-    margin: 10PX;
+    margin: 10px;
 }
 
 .anos a:hover {
-    background-color: lightskyblue;
-}
-
-.courses {
-    margin-top: 1rem ;
-    text-wrap: wrap;
-    padding-bottom: 2rem;
+    background-color: #2ba296;
 }
 
 .courses .menu {
@@ -87,8 +77,6 @@ header {
 main .title1 {
     background-color: white;
     text-align: center;
-    font-size: 2rem;
-    padding: 1rem;
 }
 
 .courses .menu > li {
@@ -98,7 +86,6 @@ main .title1 {
 }
 
 .course {
-    width: 100%;
     display: block;
     text-decoration: none;
     color: black;
@@ -136,7 +123,6 @@ main .title1 {
     color: white;
     background-color: #1344de;
     width: 20%;
-    height: 50px;
     text-decoration: none;
     font-weight: 700;
     line-height: 50px;
@@ -150,12 +136,12 @@ main .title1 {
 }
 
 .border {
-    width: 104%;
+    width: 106%;
     height: 104%;
     background: conic-gradient(blue, darkblue, red, darkred);
     position: absolute;
     top: -2%;
-    left: -2%;
+    left: -3%;
     z-index: -99;
     border-radius: 15px;
     animation: spin 1s infinite;
@@ -186,9 +172,8 @@ main .title1 {
 }
 
 .teachers > .menu {
-    background-image: url(/images/background1.jpg);
-    height: 500px;
-    margin-top: 10px;
+    margin: 10rem 0;
+    box-sizing: border-box;
 }
 
 .teachers .menu li {
@@ -199,17 +184,15 @@ main .title1 {
     display: block;
     width: 120px;
     height: 120px;
-    border-radius: 70px;
+    border-radius: 50%;
     border: 5px solid black; 
     margin: auto;
-    margin-top: 10rem;
     transition: width 1.5s, transform 1s, height 1.5s, border-radius 1s;
 }
 
 .teachers .name {
     text-align: center;
     color: black;
-
 }
 
 .teachers a {
@@ -238,8 +221,7 @@ main .title1 {
 }
 
 .feedback > ul.menu > li {
-    width: 400px;
-    height: auto;
+    width: 600px;
     background-color: #1344de;
     padding: 20px;
     border-radius: 50% 10px 10px 10px;
@@ -313,7 +295,7 @@ main .title1 {
     line-height: 50px;
     margin: 0;
     padding: 25px 5px;
-    text-shadow: 1px 2px 3px #1344de;
+    text-shadow: 0 2px 3px gray;
 }
 
 .consult ul > li:nth-child(2){
@@ -361,7 +343,6 @@ main .title1 {
 
 .signup > a.center:hover {
     box-shadow: 0 0 3px #f8d72e;
-    transform: translateY(-3px);
     background-color: #1344de;
     color: #f8d72e;
 }
@@ -372,4 +353,151 @@ main .title1 {
 
 .signup h1:last-child {
     display: none;
+}
+
+#bar {
+    display: none;
+}
+
+#quitM {
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 100%;
+    background-color: red;
+    color: white;
+    height: 1rem;
+    line-height: 1rem;
+}
+
+@media  screen and (width < 1000px) {
+    body > * {
+        overflow-x: hidden;
+    }
+
+    #bar {
+        display: block;
+        position: absolute;
+        right: 0;
+        padding: 10px;
+    }
+
+    .flex {
+        display: block;
+    }
+
+    nav .menu {
+        display: flex;
+    }
+
+    .anos {
+        width: 100%;
+        padding: 0;
+        margin: 1rem 0;
+    }
+
+    nav .right {
+        position: fixed;
+        background-color: #2ba296   ;
+        z-index: 999;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 30%;
+        display: none;
+    }
+
+    nav .right a {
+        color: white !important;
+        border-radius: 10px 0 0 10px !important;
+    }
+    
+    .ads {
+        width: 100%;
+    }
+
+    .anos {
+        width: 100%;
+        padding: 0;
+    }
+
+    .courses .menu > li {
+        width: 100%;
+    }
+
+    .courses .more {
+        width: 80%;
+    }
+
+    .teachers .menu {
+        margin: 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .signup input {
+        width: 90%; 
+    }
+
+    .signup a.center {
+        width: 90%;
+    }
+
+    .consult > div{
+        padding: 0 !important;
+    }
+
+    .consult p {
+        text-align: center;
+        width: 100% !important;
+        display: block;
+        margin: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .feedback > ul.menu > li {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .feedback .menu h4 {
+        text-align: center;
+    }
+
+    .rate {
+        display: block;
+        width: max-content;
+        margin-left: auto;
+        margin-right: auto;
+    }
+     
+    .feedback img {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .fa-angle-left {
+        top: 30%;
+        left: 0;
+        z-index: 999;
+    }
+
+    .fa-angle-right {
+        top: 30%;
+        right: 0;
+        z-index: 999;
+    }
+
+    footer a {
+        text-wrap: wrap;
+    }
+
+    .consult ul {
+        padding: 20px;
+    }
+
+    .teachers ul {
+        display: block;
+    }
 }

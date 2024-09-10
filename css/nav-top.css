@@ -2,6 +2,10 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+.hide {
+    display: none;
+}
+
 .flex {
     display: flex;   
     flex-wrap: wrap;                                                                                                                   
@@ -66,6 +70,7 @@ nav img {
     color: #1344de;
     box-sizing: border-box;
     padding: 8px;
+    box-sizing: border-box;
 }
 
 
@@ -80,7 +85,7 @@ nav img {
 .fixed {
     left: 0;
     right: 0;
-    z-index: 99; 
+    z-index: 99999; 
     background-color: white; 
     top: 0; 
     position: fixed;
@@ -120,8 +125,6 @@ footer ul > li a {
 footer > div:last-child {
     border-top: 2px solid white;
     text-align: center;
-    height: 4rem;
-    line-height: 4rem;
 }
 
 #top {
@@ -138,4 +141,10 @@ footer > div:last-child {
     text-align: center;
     line-height: 3rem;
     border-radius: 50%;
+}
+
+@media screen and (width >= 1000px) {
+    nav .right {
+        display: flex !important;
+    }
 }

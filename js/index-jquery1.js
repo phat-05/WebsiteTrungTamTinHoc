@@ -32,16 +32,20 @@ $(document).ready(function() {
                 "left": "-100%",
             }, 1000);
             $(`.feedback .menu li:nth-child(${i + 2})`).animate({
-                "left": "50%",
-                "box-shadow": "0 3px 3px blue",
                 "z-index": 1,
                 "opacity": 1
+            }, 100);
+            $(`.feedback .menu li:nth-child(${i + 2})`).animate({
+                "left": "50%",
+                "box-shadow": "0 3px 3px blue",
             }, 1000);
+            $(`.feedback .menu li:nth-child(${i + 1})`).animate({
+                "z-index": 0,
+                "opacity": 0.7
+            }, 100);
             $(`.feedback .menu li:nth-child(${i + 1})`).animate({
                 "left": "10%",
                 "box-shadow": "none",
-                "z-index": 0,
-                "opacity": 0.7
             }, 1000);
             $(`.feedback .menu li:nth-child(${i + 3})`).css({
                 "display": "block",
@@ -69,10 +73,12 @@ $(document).ready(function() {
                 "left": "200%"
             }, 1000);
             $(`.feedback .menu li:nth-child(${i})`).animate({
-                "left": "50%",
-                "box-shadow": "0 3px 3px blue",
                 "z-index": 1,
                 "opacity": 1
+            }, 100)
+            $(`.feedback .menu li:nth-child(${i})`).animate({
+                "left": "50%",
+                "box-shadow": "0 3px 3px blue",
             }, 1000);
             $(`.feedback .menu li:nth-child(${i - 1})`).css({
                 "display": "block",
@@ -83,15 +89,19 @@ $(document).ready(function() {
                 "opacity": 0.7
             })
             $(`.feedback .menu li:nth-child(${i - 1})`).animate({
+                "z-index": 0,
+                "opacity": 0.7
+            }, 100);
+            $(`.feedback .menu li:nth-child(${i - 1})`).animate({
                 "left": "10%",
                 "box-shadow": "none",
-                "z-index": 0,
-                "opacity": 0.7
             }, 1000);
             $(`.feedback .menu li:nth-child(${i + 1})`).animate({
-                "left": "90%",
                 "z-index": 0,
                 "opacity": 0.7
+            }, 100);
+            $(`.feedback .menu li:nth-child(${i + 1})`).animate({
+                "left": "90%",
             }, 1000);
             i--
         }
